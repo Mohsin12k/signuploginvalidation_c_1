@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/icon.jpg" type="image/x-icon">
+    <script defer src="main.js"></script>
+    <script defer src="https://kit.fontawesome.com/36314ca1f4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="header">
+        <h1 class="header_h1">Login</h1>
+        <nav class="header_nav">
+            <p class="nav_p">Login</p>
+            <button class="nav_button addClass">
+                <i class="signUpBtn transformShow fa-solid fa-right-to-bracket"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="wrapper">
+        <section class="wrapper_section">
+            <h2 class="wrapper_h2">Login</h2>
+            <span class="wrap">
+            <p class="displayErrorMessage"></p>
+            </span>
+            <form class="wrapper_form">                
+                <article class="form_article">
+                    <label for="userEmail">
+                        <i class="fa-solid fa-envelope"></i>
+                    </label>
+                    <input type="email" id="userEmail" placeholder="Enter Email">
+                </article>
+
+                <article class="form_article">
+                    <label for="userPassword">
+                        <i class="fa-solid fa-lock"></i>
+                    </label>
+                    <input type="password" id="userPassword" placeholder="Enter Password">
+                </article>
+
+                <button class="formButton" type="submit">Login</button>
+            </form>
+            <p class="wrapper_p">
+                Don't have an Account? <a href="index.html">SignUp</a>
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>
+            Copyright &copy; <span class="dateTimeShow"></span>
+        </p>
+    </footer>
+</body>
+</html>
